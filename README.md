@@ -1,4 +1,4 @@
-# HTML2JSONLD-PHP
+# html2jsonld-php
 
 This library offers the ability to read HTML from URLs, file paths and strings and return any Markup (JSON-LD or Microdata) found within it in the JSON-LD format.
 
@@ -69,6 +69,7 @@ Markup content may contain image data in the form of URLs, where these images ar
 * `$downloadSize` - Default is `500000`. This will limit the size (in Bytes) of the content downloaded from the source.
 
 ## Development
+
 ### Installation
 
 After cloning this repository, run `composer install` to install dependencies (including dev-dependencies).
@@ -82,4 +83,12 @@ To run every test:  `vendor/bin/phpunit tests/unit` from within the project root
 To add a new test file, simply put it under `tests/resources` as `<your-test-file>.html`.
 
 #### Tested against 
+
 PHP version 8.1
+
+
+## Acknowledgements
+
+The project has received funding from the European Union's Horizon 2020 research and innovation program under grant agreement No 101092990.
+
+See also https://nlnet.nl/project/StructuredEmail/
